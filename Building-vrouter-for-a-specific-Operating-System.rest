@@ -1,6 +1,5 @@
 1. Clone 3 repos viz vrouter, sandesh and build using below mentioned manifest.xml
 
-$ mkdir repo
 $ cat .repo/manifest.xml 
 
 <manifest>
