@@ -1,1 +1,0 @@
-https://github.com/Juniper/contrail-vrouter/wiki/Vrouter-Core-file-analysis
