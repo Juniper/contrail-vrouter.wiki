@@ -4,4 +4,4 @@ Welcome to the contrail-vrouter wiki!
 <h3> GDB </h3>
 [vrouter](https://github.com/Juniper/contrail-controller/wiki/Analyzing-vRouter-Agent-core)
 <h3> Sandesh Traces </h3>
-[sandesh](https://github.com/Juniper/contrail-controller/wiki/Dump-sandesh-trace-buffer)
+https://github.com/Juniper/contrail-controller/wiki/Dump-sandesh-trace-buffer
